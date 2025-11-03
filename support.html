@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — GiveHub</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="logo">
+        <a href="index.html" style="text-decoration:none;display:flex;gap:10px;align-items:center;color:inherit">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#14b8a6"/><path d="M7 12l3 3 7-7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="brand">GiveHub</div>
+        </a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="browse.html">Browse</a>
+        <a class="btn" href="donate.html">Donate</a>
+        <a class="btn" href="track.html">Track</a>
+        <a class="btn" href="admin.html">Admin</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:720px">
+      <h2>Contact Support</h2>
+      <p class="muted">Have a question or need help? Send us a message and we'll get back to you.</p>
+      <form id="support-form">
+        <label>Your name<input name="name" required /></label>
+        <label>Email<input type="email" name="email" required /></label>
+        <label>Subject<input name="subject" required /></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button type="submit">Send</button>
+      </form>
+      <div id="support-result" class="muted"></div>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+      <div class="grid">
+        <div class="product"><h3>How do I donate an item?</h3><p class="muted">Go to Donate, fill the form, and upload a photo. Items are approved before listing.</p></div>
+        <div class="product"><h3>Who can claim items?</h3><p class="muted">Verified charities or individuals acting on behalf of local communities.</p></div>
+        <div class="product"><h3>How is tracking updated?</h3><p class="muted">Admins add status updates as items move. You can check status on the Track page.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">GiveHub — we're here to help</div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="support.js"></script>
+</body>
+</html>

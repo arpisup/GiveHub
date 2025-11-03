@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin — GiveHub</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="logo">
+        <a href="index.html" style="text-decoration:none;display:flex;gap:10px;align-items:center;color:inherit">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#14b8a6"/><path d="M7 12l3 3 7-7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="brand">GiveHub</div>
+        </a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="browse.html">Browse</a>
+        <a class="btn" href="donate.html">Donate</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:640px">
+      <h2>Admin sign in</h2>
+      <div id="auth-bar" class="auth-bar">
+        <span id="welcome" class="muted">Not signed in</span>
+        <button id="login-btn">Sign in</button>
+        <button id="logout-btn" class="hidden">Sign out</button>
+      </div>
+      <div id="login-modal" class="card">
+        <form id="auth-form">
+          <label>Username<input name="username" required /></label>
+          <label>Password<input type="password" name="password" required /></label>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button id="do-login" type="button">Sign in</button>
+            <button id="do-register" type="button">Register</button>
+            <button id="auth-close" type="button">Close</button>
+          </div>
+        </form>
+        <div id="auth-msg" class="muted"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Pending approvals</h2>
+      <div id="admin-list" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Tracking updates</h2>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <input id="trk-id" placeholder="Product ID" style="max-width:140px"/>
+        <input id="trk-status" placeholder="Status e.g., in-transit"/>
+        <input id="trk-area" placeholder="Area e.g., Downtown"/>
+        <input id="trk-note" placeholder="Note (optional)"/>
+        <button id="trk-submit">Add tracking</button>
+      </div>
+      <div id="admin-recent" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">GiveHub — admin panel</div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

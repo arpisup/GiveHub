@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track Donation — GiveHub</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="logo">
+        <a href="index.html" style="text-decoration:none;display:flex;gap:10px;align-items:center;color:inherit">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="6" fill="#14b8a6"/><path d="M7 12l3 3 7-7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div class="brand">GiveHub</div>
+        </a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="browse.html">Browse</a>
+        <a class="btn" href="donate.html">Donate</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="max-width:720px">
+  <h2>Track a product</h2>
+  <label>Product ID<input id="track-id" /></label>
+  <button id="track-btn">Get tracking</button>
+  <div id="track-output"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">GiveHub — track your impact</div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="track.js"></script>
+</body>
+</html>

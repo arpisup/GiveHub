@@ -1,0 +1,1 @@
+This folder contains the frontend static site for GiveHub. Open `index.html` in your browser or run the backend server which will serve it at http://localhost:3000/.
